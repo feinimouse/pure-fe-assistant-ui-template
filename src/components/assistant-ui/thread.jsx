@@ -33,6 +33,7 @@ import {
 } from "@/components/assistant-ui/attachment";
 
 import { cn } from "@/lib/utils";
+import { Reasoning, ReasoningGroup } from "@/components/assistant-ui/reasoning";
 
 export const Thread = () => {
   return (
@@ -241,6 +242,8 @@ const AssistantMessage = () => {
             components={{
               Text: MarkdownText,
               tools: { Fallback: ToolFallback },
+              Reasoning: Reasoning,
+              ReasoningGroup: ReasoningGroup
             }} />
           <MessageError />
         </div>
