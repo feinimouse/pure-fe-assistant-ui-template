@@ -1,4 +1,3 @@
-"use client";;
 import { useEffect, useState } from "react";
 import { XIcon, PlusIcon, FileText } from "lucide-react";
 import {

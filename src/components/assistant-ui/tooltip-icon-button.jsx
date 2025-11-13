@@ -1,4 +1,3 @@
-"use client";;
 import { forwardRef } from "react";
 import { Slottable } from "@radix-ui/react-slot";
 
