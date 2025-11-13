@@ -2,13 +2,15 @@ import { createBrowserRouter } from 'react-router-dom'
 import Hello from '@/pages/hello';
 import ConsumeAssistant from '@/pages/consume-assistant';
 
-export default  createBrowserRouter([
+export default createBrowserRouter([
     {
         path: '/',
-        element: <Hello/>
+        element: <Hello />
     },
     {
         path: '/test',
-        element: <ConsumeAssistant/>
+        element: <ConsumeAssistant />
     }
-]);
+], {
+    basename: import.meta.env.BASE_URL
+});
